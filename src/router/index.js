@@ -1,8 +1,8 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import Home from '../pages/Home.vue'
+import DataMapping from '../pages/DataMapping.vue'
 
 const routes = [
-  { path: '/', component: Home }
+  { path: '/', component: DataMapping }
 ]
 
 const router = createRouter({
