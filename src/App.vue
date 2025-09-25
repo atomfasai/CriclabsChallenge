@@ -1,46 +1,40 @@
 <template>
-  <div id="app">
-    <NavBar />
-    <div class="body-layout">
-      <SideBar />
-      <div class="content">
-        <router-view />
-      </div>
-    </div>
-  </div>
+     <Navbar />
+    <main class="main-content">
+      <Menu/>
+      
+    </main>
 </template>
 
 <script setup>
-  import NavBar from './components/NavBar.vue'
-  import SideBar from './components/SideBar.vue'
+  import Navbar from './components/Navbar.vue'
+  import Menu from './components/Menu.vue'
 </script>
 
 <style>
-  html, body, #app 
+
+  html, body
   {
     margin: 0;
     padding: 0;
-    width: 100%;
     height: 100%;
+    width: 100%;
+    background-color: lightgray;
   }
 
   #app 
   {
+    padding: 0;
+    margin: 0;
+    min-height: 100%;
+    min-width: 100%;
     display: flex;
     flex-direction: column;
-    height: 100vh;
   }
 
-  .body-layout 
+  .main-content 
   {
-    display: flex;
-    flex: 1;
-  }
-
-  .content 
-  {
-    flex: 1;
-    background-color: lightgray;
-    overflow: auto;
+    margin-top: 8vh;
+    width: 100%;
   }
 </style>

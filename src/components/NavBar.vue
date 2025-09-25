@@ -2,28 +2,31 @@
   <header class="navbar">
     <div class="navbar-content">
         <img :src="logo" alt="Logo" class="logo" />
-        PDPA/International School
+        <span>PDPA/International School</span>
         <img :src="dropdown" alt="dropdown" class="dropdown" />
     </div>
-    <img :src="user" alt="user" class="user" />
+    <img :src="profilepic" alt="profilepic" class="profilepic" />
   </header>
 </template>
 
 <script setup>
     import logo from '../assets/logo.png'
     import dropdown from '../assets/dropdown.png'
-    import user from '../assets/user.png'
+    import profilepic from '../assets/profilepic.png'
 </script>
 
 
 <style scoped>
-    .navbar 
-    {
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        z-index: 1000;
         display: flex;
         align-items: center;
         background-color: white;
         height: 8vh;
-        width: 100%;
     }
 
     .navbar-content 
@@ -46,9 +49,9 @@
         margin-left: 1vh;
     }
 
-    .user 
+    .profilepic 
     {
-        height: 50%; 
+        height: 55%; 
         margin-left: auto;
         padding-right: 5vh;
     }

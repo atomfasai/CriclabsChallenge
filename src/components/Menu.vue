@@ -1,6 +1,6 @@
 <template>
-  <header class="sidebar">
-    <div v-for="item in sidebarItems" :key="item.name" class="sidebar-item">
+  <header class="menu">
+    <div v-for="item in menuItems" :key="item.name" class="menu-item">
       <img :src="item.icon" :alt="item.name" class="pic" />
       {{ item.name }}
     </div>
@@ -16,7 +16,7 @@
     import lock from '../assets/lock.png'
 
 
-    const sidebarItems = [
+    const menuItems = [
         { name: 'Data Mapping', icon: datamapping },
         { name: 'Governance Document', icon: governance },
         { name: 'Employee Awareness', icon: user },
@@ -27,26 +27,29 @@
 </script>
 
 <style scoped>
-    .sidebar 
+    .menu 
     {
-        position: fixed;
-        top: 8vh;
-        left: 0;
         width: 20%;
-        height: calc(100vh - 8vh);
+        height: 50%;
         display: flex;
         flex-direction: column;
         align-items: flex-start;
-        padding: 1rem;
+        padding: 1.5vh;
     }
 
-    .sidebar-item 
+    .menu-item 
     {
         display: flex;
         align-items: center;
         width: 100%;
-        padding: 0.5rem 0;
+        padding: 1.6vh;
         color: black;
+        cursor: pointer;
+    }
+
+    .menu-item:hover 
+    {
+        color: green;
         cursor: pointer;
     }
 
@@ -56,4 +59,5 @@
         height: 24px;
         margin-right: 0.5rem;
     }
+
 </style>
